@@ -1,6 +1,5 @@
-Ótima escolha\! O MyFinance – Sistema de Gestão Financeira Pessoal é um excelente projeto para a turma porque permite trabalhar praticamente todos os conceitos importantes de desenvolvimento Full Stack, desde CRUDs e relacionamentos até regras de negócio, transações no banco de dados, gráficos, autenticação e controle de permissões.
+## MyFinance
 
-Minha proposta é transformar a ideia em um produto de verdade, que possa ser publicado e utilizado por qualquer pessoa para organizar sua vida financeira.
 
 O projeto será desenvolvido com:
 
